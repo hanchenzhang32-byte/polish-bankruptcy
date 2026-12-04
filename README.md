@@ -1,5 +1,7 @@
 # Bankruptcy Prediction for Polish Companies
 
+[![CI](https://github.com/hanchenzhang32-byte/polish-bankruptcy/actions/workflows/ci.yml/badge.svg)](https://github.com/hanchenzhang32-byte/polish-bankruptcy/actions/workflows/ci.yml)
+
 Can a model warn a lender that a company will go bankrupt, one to five years before it happens, and how much better is it than a classic finance score?
 
 I work on credit risk data in my internship, and my other project ([UK SME Financial Health](https://github.com/hanchenzhang32-byte/uk-sme-financial-health)) only has balance sheet data. This dataset also has profit and loss ratios and real bankruptcy outcomes, so I used it to test models properly against a finance baseline and to check how far the results can be trusted.
